@@ -1,0 +1,11 @@
+{
+  "name": "forno72",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/regras.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "prepare:publicacao": "node tools/publicacao.mjs"
+  }
+}

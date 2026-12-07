@@ -1,0 +1,55 @@
+.order-layout { display: grid; align-items: start; gap: 1.4rem; }
+.cart-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .35rem .8rem; margin-bottom: .65rem; }
+.cart-heading .text-button, .cart-edit { font-size: .8rem; }
+.cart-heading button, .cart-edit a, .cart-edit button { min-height: 36px; }
+.cart-edit { display: flex; align-items: center; gap: .8rem; margin-top: .55rem; }
+.cart-edit a, .cart-edit button { display: inline-flex; align-items: center; color: var(--gold); text-decoration: underline; text-underline-offset: 4px; }
+.cart-lines { border-top: 1px solid var(--line); }
+.cart-line { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: .45rem .7rem; padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.cart-line > img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius); }
+.cart-line h2 { font-size: clamp(1.28rem, 3vw, 1.75rem); text-wrap: wrap; }
+.cart-line .line-details { margin-top: .3rem; }
+.cart-price { grid-column: 2; display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: .55rem; }
+.cart-price strong { white-space: nowrap; }
+.order-summary { min-width: 0; padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--ash); }
+.order-summary h2 { margin-bottom: .95rem; font-size: 1.8rem; }
+.order-summary .button.primary { width: 100%; margin-block: .8rem; }
+.order-summary .help { margin-top: .35rem; }
+.totals-list { display: grid; gap: .4rem; font-size: .86rem; }
+.totals-list > div { display: flex; align-items: start; justify-content: space-between; gap: .75rem; }
+.totals-list dd { margin: 0; text-align: right; }
+.totals-list .grand-total { margin-block: .45rem; padding-block: .65rem .2rem; border-top: 1px solid var(--line); font-weight: 650; }
+.grand-total dd { color: var(--gold); font-size: 1.23rem; line-height: 1.3; }
+.grand-total small { display: block; color: var(--quiet); font-size: .71rem; font-weight: 400; }
+.coupon-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: .4rem; margin-top: .8rem; }
+.coupon-form .button { min-height: 45px; }
+.active-coupon { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .35rem; margin-block: .45rem; color: var(--leaf); font-size: .78rem; }
+.active-coupon span { display: inline-flex; align-items: center; gap: .3rem; }
+.active-coupon button { min-height: 35px; color: var(--quiet); }
+.coupon-details { margin-top: .6rem; color: var(--quiet); font-size: .79rem; }
+.coupon-details summary { min-height: 34px; cursor: pointer; }
+.coupon-details ul { padding-left: 1.15rem; }
+.checkout-form, .form-grid { display: grid; gap: .75rem; }
+.order-panel { min-width: 0; padding: .9rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--ash); }
+.order-panel legend { padding-inline: .4rem; font: 600 1.18rem/1.2 var(--display); }
+.delivery-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; margin-bottom: .45rem; }
+.delivery-options .tile-option > span { flex-direction: row; align-items: center; justify-content: start; gap: .4rem; }
+.delivery-options .tile-option svg { flex: none; }
+[data-fee-status] { margin-bottom: .6rem; }
+.checkout-submit { width: fit-content; }
+.checkout-items { list-style: none; padding: 0; }
+.checkout-items > li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .5rem; padding-bottom: .6rem; margin-bottom: .6rem; border-bottom: 1px solid var(--line); font-size: .85rem; }
+.checkout-items .line-details { width: 100%; }
+.order-message { margin-top: 1.65rem; }
+.order-message h2 { font-size: clamp(1.75rem, 4vw, 2.65rem); }
+.order-message p, .order-message .actions { margin-block: .65rem; }
+@media (min-width: 580px) {
+  .cart-line { grid-template-columns: 82px minmax(0, 1fr) auto; gap: .75rem; }
+  .cart-price { grid-column: auto; align-self: start; flex-direction: column; align-items: end; }
+  .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .order-panel, .order-summary { padding: 1.25rem; }
+}
+@media (min-width: 860px) {
+  .order-layout { grid-template-columns: minmax(0, 1fr) minmax(17.5rem, .48fr); gap: clamp(1.5rem, 3vw, 3.25rem); }
+  .order-summary { position: sticky; top: calc(var(--header-height) + 1rem); }
+}

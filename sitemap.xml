@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exemplo local. Gere as URLs finais com tools/publicacao.mjs. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://forno72.example/</loc></url>
+  <url><loc>https://forno72.example/cardapio.html</loc></url>
+  <url><loc>https://forno72.example/monte-sua-pizza.html</loc></url>
+  <url><loc>https://forno72.example/promocoes.html</loc></url>
+  <url><loc>https://forno72.example/sobre.html</loc></url>
+  <url><loc>https://forno72.example/contato.html</loc></url>
+</urlset>

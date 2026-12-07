@@ -1,0 +1,43 @@
+@font-face{font-family:Inter;src:url("../assets/fonts/inter-normal.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url("../assets/fonts/playfair-normal.woff2") format("woff2");font-weight:600 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url("../assets/fonts/playfair-italic.woff2") format("woff2");font-weight:600 800;font-style:italic;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url("../assets/fonts/barlow-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+
+:root {
+  --charcoal: #171412;
+  --ash: #211b17;
+  --smoke: #292421;
+  --pomodoro: #c43d30;
+  --pomodoro-button: #ac3126;
+  --pomodoro-hover: #92271f;
+  --cream: #f5e8d3;
+  --flour: #fbf0df;
+  --paper: #efe1c9;
+  --basil: #657449;
+  --leaf: #a8b78c;
+  --gold: #d5a253;
+  --rust: #ed9a8a;
+  --text: #f5e8d3;
+  --quiet: #c5b5a4;
+  --line: #56463c;
+  --focus: #f1bf6b;
+  --display: "Playfair Display", Georgia, serif;
+  --body: Inter, Arial, sans-serif;
+  --condensed: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --section: clamp(3.4rem, 7vw, 7rem);
+  --gutter: clamp(1rem, 5.7vw, 6.75rem);
+  --max-width: 1520px;
+  --header-height: 64px;
+  --radius: 5px;
+  --fast: 170ms;
+  --ease: cubic-bezier(.23, 1, .32, 1);
+  --overlay: 0 18px 80px #100b09a8;
+}
